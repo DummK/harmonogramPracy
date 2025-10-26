@@ -1,0 +1,15 @@
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\obj\Debug\net8.0\harmonogramPracy.GeneratedMSBuildEditorConfig.editorconfig
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\obj\Debug\net8.0\harmonogramPracy.AssemblyInfoInputs.cache
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\obj\Debug\net8.0\harmonogramPracy.AssemblyInfo.cs
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\obj\Debug\net8.0\harmonogramPracy.csproj.CoreCompileInputs.cache
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\obj\Debug\net8.0\harmonogramPracy.sourcelink.json
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\bin\Debug\net8.0\harmonogramPracy.exe
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\bin\Debug\net8.0\harmonogramPracy.deps.json
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\bin\Debug\net8.0\harmonogramPracy.runtimeconfig.json
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\bin\Debug\net8.0\harmonogramPracy.dll
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\bin\Debug\net8.0\harmonogramPracy.pdb
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\obj\Debug\net8.0\harmonogramPracy.dll
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\obj\Debug\net8.0\refint\harmonogramPracy.dll
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\obj\Debug\net8.0\harmonogramPracy.pdb
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\obj\Debug\net8.0\harmonogramPracy.genruntimeconfig.cache
+D:\all\Myapps\Csharp\zadanie\harmonogramPracy\obj\Debug\net8.0\ref\harmonogramPracy.dll

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("harmonogramPracy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+93bcc7642433b284a765d86efdcb9314ad398eb2")]
 [assembly: System.Reflection.AssemblyProductAttribute("harmonogramPracy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("harmonogramPracy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
