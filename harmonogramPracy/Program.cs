@@ -1,4 +1,5 @@
-﻿using System.Numerics;
+﻿using System.Collections.Generic;
+using System.Numerics;
 
 namespace harmonogramPracy
 {
@@ -51,25 +52,54 @@ namespace harmonogramPracy
             else{ return result; }
         }
 
-        
         static int nww(int a, int b, int c)
         {
             List<int> listA = CzynnikiPierwsze(a);
+            List<int> listB = CzynnikiPierwsze(b);
+            List<int> listC = CzynnikiPierwsze(c);
 
-            int biggestA = 0, biggestB = 0, biggestC = 0;
-            for (int i = 0; i < listA.Count - 1; i++)
-            {
-                
-            }
+            IGrouping<int, int> grupowanieCzynnikowA = listA
+                .GroupBy(x => x)
+                .OrderByDescending(g => g.Count())
+                .ThenByDescending(g => g.Key)
+                .First();
+
+            int biggestA = grupowanieCzynnikowA.Key;
+            int powerA = grupowanieCzynnikowA.Count();
+            int resultA = Convert.ToInt32(Math.Pow(biggestA, powerA));
+
+            IGrouping<int, int> grupowanieCzynnikowB = listB
+                .GroupBy(x => x)
+                .OrderByDescending(g => g.Count())
+                .ThenByDescending(g => g.Key)
+                .First();
+
+            int biggestB = grupowanieCzynnikowB.Key;
+            int powerB = grupowanieCzynnikowB.Count();
+            int resultB = Convert.ToInt32(Math.Pow(biggestB, powerB));
+
+            IGrouping<int, int> grupowanieCzynnikowC = listC
+                .GroupBy(x => x)
+                .OrderByDescending(g => g.Count())
+                .ThenByDescending(g => g.Key)
+                .First();
+
+            int biggestC = grupowanieCzynnikowC.Key;
+            int powerC = grupowanieCzynnikowC.Count();
+            int resultC = Convert.ToInt32(Math.Pow(biggestC, powerC));
+
+            return resultA * resultB * resultC;
         }
         
+
+
         static void Main(string[] args)
         {
-            //int godzinX = Convert.ToInt32(Console.ReadLine());
-            //int godzinY = Convert.ToInt32(Console.ReadLine());
-            //int godzinZ = Convert.ToInt32(Console.ReadLine());
+            int godzinX = Convert.ToInt32(Console.ReadLine());
+            int godzinY = Convert.ToInt32(Console.ReadLine());
+            int godzinZ = Convert.ToInt32(Console.ReadLine());
 
-            Console.WriteLine(nwd(120, 420, 150));
+            
         }
     }
 }
